@@ -197,7 +197,7 @@ For bugs and feature requests, open a GitHub issue.
 
 - API docs: https://uthana.com/docs/api
 - Issues: use this repository's GitHub issue tracker
-- Support: join the Uthana Discord: https://discord.gg/PbMzMPSyTG or email support (at) uthana.com
+- Support: join the Uthana Discord: https://discord.gg/X7p3QtMvg7 or email support (at) uthana.com
 
 ## License
 
